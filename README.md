@@ -5,7 +5,6 @@
 **Estudante de Sistemas de Internet na UTFPR | Desenvolvedor Front-end / Full-stack Jr.**
 
 *Focado em construir interfaces modernas, aplicações web e mobile com React, React Native, TypeScript e SQL.*  
-💼 **Buscando oportunidade remota (CLT / PJ)**
 
 </div>
 
